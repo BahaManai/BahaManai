@@ -99,9 +99,8 @@ I enjoy turning complex ideas into practical products, improving system performa
 ## GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=BahaManai&show_icons=true&theme=algolia&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=BahaManai&layout=compact&langs_count=8&theme=algolia&hide_border=true&bg_color=0d1117"/>
-</div>
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=BahaManai&theme=microsoft-dark&hide_border=true&border_radius=10)](https://git.io/streak-stats)</div>
 
 ---
 

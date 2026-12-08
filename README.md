@@ -98,11 +98,13 @@ I enjoy turning complex ideas into practical products, improving system performa
 
 ## GitHub Analytics
 
-<div align="center">
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=BahaManai&show_icons=true&rank_icon=github&bg_color=0F172A&title_color=F5B041&icon_color=F5B041&text_color=F8FAFC&ring_color=F5B041" width="420"/>
+</p>
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=BahaManai&theme=microsoft-dark&hide_border=true&border_radius=10)](https://git.io/streak-stats)</div>
-
----
+<p align="center">
+  <img src="https://gitshine.com/card/BahaManai?theme=night" width="800"/>
+</p>
 
 ## Let's Connect
 
